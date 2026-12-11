@@ -1,0 +1,69 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>412 S2</title>
+        <item>
+            <title>0.1.14</title>
+            <pubDate>Fri, 11 Dec 2026 13:59:18 -0500</pubDate>
+            <sparkle:version>0.1.14</sparkle:version>
+            <sparkle:shortVersionString>0.1.14</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Some hover text caught up with the knob it's hovering over.
+
+Quit Logic and this swaps itself in. Your songs come along.
+]]></description>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412-S2-0.1.14-0.1.14.zip" length="6024039" type="application/octet-stream" sparkle:edSignature="2Lna4StA4uF5ZI9GncdpQqPou8drjbvFZWym26t7VEqao6tfBOek5azmo8HaT5Iw4IOVG4xC8I5YvFRxLWZrBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.14-0.1.13.delta" sparkle:deltaFrom="0.1.13" length="186362" type="application/octet-stream" sparkle:edSignature="kv6pubaUOcqqg1TZS79yEB9gRXocI1OjdmRFCebAjyXPPNJBB0cECF1D1ynoWKY+X3bh07Kinvl3ay7p97aXCQ=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.14-0.1.12.delta" sparkle:deltaFrom="0.1.12" length="290950" type="application/octet-stream" sparkle:edSignature="YfMkqdPKZxqMV4WGeRjzD6y5ZFVTKeKTv6YAMKJdyjVB2si+xuf68pn9HD54SC0EVBGD0KvzPEgrGNmsUdwOAQ=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.14-0.1.11.delta" sparkle:deltaFrom="0.1.11" length="471138" type="application/octet-stream" sparkle:edSignature="x3PhdafEek8NWwVffFAczuSMCYxJk87uHfuHDIN+W3oyP5VpTSPFsxTOCLNnM9OWCl6KUnJaidVKAgI2Sl5DBg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.13</title>
+            <pubDate>Fri, 11 Dec 2026 13:09:23 -0500</pubDate>
+            <sparkle:version>0.1.13</sparkle:version>
+            <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[It asks 412 Updater for news when Logic opens it now, not only when you open its window. Quietly. Nobody has to be told.
+
+Quit Logic and this swaps itself in. Your songs come along.
+]]></description>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412-S2-0.1.13-0.1.13.zip" length="6023965" type="application/octet-stream" sparkle:edSignature="zwgemM1HluDcay57FJ5LTQYdm0pM2yX6STAO5Bho3rx/afM+jraTE0k21+NzFGGdDXayIDw8ZZA9jts3zuH6AQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.13-0.1.12.delta" sparkle:deltaFrom="0.1.12" length="278618" type="application/octet-stream" sparkle:edSignature="lvTb9wL/0h85PF5hr/RuBgdiDSYBA+8wv5X5ZFam330sNi/eenIpKhop3NLhayse9UtXDMv3V41tguXT8kgCAg=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.13-0.1.11.delta" sparkle:deltaFrom="0.1.11" length="464830" type="application/octet-stream" sparkle:edSignature="mtQweDLUAbRpTz10qyz/Vq2kB6RfYgTpjv2Y9kCXH/g285aEMbzzBlCEjqgtK32sl1ArQKPER99bqFagEDrqCg=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.13-0.1.10.delta" sparkle:deltaFrom="0.1.10" length="499362" type="application/octet-stream" sparkle:edSignature="YekWrH/MkUZF+JQyEyZ7ncEDf9h9Be/+z+BHuJeUbdOXP8EKMnbjDdhgxcoYWYRHSG1XzH8dudLGWxM/itMeCA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.1.12</title>
+            <pubDate>Fri, 11 Dec 2026 11:30:43 -0500</pubDate>
+            <sparkle:version>0.1.12</sparkle:version>
+            <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Pots turn as far as your hand does. Slow hands included. The trackpad stops when your fingers do.
+
+The limiter catches without the click. Nothing leaves louder than it should, even when you ask it to.
+
+Songs you already have open the way you left them. New strips get the new sound. Click the name if you'd like to argue.
+
+The controls you actually use start to look like it.
+
+DRIVE's cousin went through the trash. It came back worse.
+
+Quit Logic and this swaps itself in. Your songs come along.
+]]></description>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412-S2-0.1.12-0.1.12.zip" length="6023442" type="application/octet-stream" sparkle:edSignature="u0mk4FI6kGJgXbOJJEeU5IP3GERB1lModf924dQA9Mw81KeZFBxOxmGv9UEeVNaJ9nTgXA5E1bZ5CIrZHNbEBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.12-0.1.11.delta" sparkle:deltaFrom="0.1.11" length="464422" type="application/octet-stream" sparkle:edSignature="2LFR8mQQKtE56+ZF3EJl9Sds94zvSQQXjpfKEE/DxY2CiMAA2/P7mTpK5U8cCtLhJlv0Gyf0BBjqehKmBse3AA=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.12-0.1.10.delta" sparkle:deltaFrom="0.1.10" length="493242" type="application/octet-stream" sparkle:edSignature="K/3oly767NlOGqK9xJxdfeldcml4petk4IGD3VSByVZiL/e8PC0HfJv/QcMPbLc4G6/4aJ/jrqN6kICsNCqBAw=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-s2/412%20S20.1.12-0.1.9.delta" sparkle:deltaFrom="0.1.9" length="639410" type="application/octet-stream" sparkle:edSignature="3oaoF35oerfLzBaiVeyTz34y9TjLHJBMXKWDiZikmXsmoJ+8TFcGnp4RenjnS6qGcPF4mjib+GvCFgHgl3CsAA=="/>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: rQP+I+q2dCAP8HNYGeiDQ9MRh/gXdz1txVs6P4AIS7rAedpK5hcDVyp1gj7QwI+VVeIviXLaFg0O9fqzBkYzBA==
+length: 5875
+-->

@@ -1,0 +1,49 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>412 Liner</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 11 Dec 2026 15:01:32 -0500</pubDate>
+            <sparkle:version>127</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412-Liner-1.0-127.zip" length="9685491" type="application/octet-stream" sparkle:edSignature="2j+wxO83lWPlKVrzrcDDShwY+GiQosOJinc7/p1H7AgniF9u3S3CFv8pC++AvAtbBCscVZdC/jtnyE2Se+VADw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner127-121.delta" sparkle:deltaFrom="121" length="248970" type="application/octet-stream" sparkle:edSignature="j0mZDnGlId3ZoNJmC2ToScZW/HEHGhjY4F+Q2mecwSHXPUiTFq9oci5nyG0i3N359/+5wTPknYNlRFOklu+XDw=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner127-119.delta" sparkle:deltaFrom="119" length="262906" type="application/octet-stream" sparkle:edSignature="DNiHU0Q61a9585mhJtRx15aJFxZRhofJBkNIsLoBkrkPpP+O5+t9TPAL1o61RzgPz4T0aNnk2bMzZfdqiEISBQ=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner127-112.delta" sparkle:deltaFrom="112" length="451926" type="application/octet-stream" sparkle:edSignature="+DPkae+kf9HhDess+D2BX8yV63ihwcA3t9NZTH1WqVxMd8VHuP4grcWe8r2COtUf5VKGnUflCpHJkw9vALqtBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0</title>
+            <pubDate>Tue, 08 Dec 2026 15:28:26 -0500</pubDate>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412-Liner-1.0-121.zip" length="9677281" type="application/octet-stream" sparkle:edSignature="tnYb6lsvgW9UcDIuHe+WOlZOM/unN5k8Ns3Hl0NMn9ZqnRBGP9WucCc+xuHhGj5U6WTtYIFYtHYndNX7b1fSBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner121-119.delta" sparkle:deltaFrom="119" length="142446" type="application/octet-stream" sparkle:edSignature="QIwypyhNGcORmQ95pZofTpjSTMqq3CKiAERIE3hRtT4sdxMlsQ0SdVAhZOhBr+zojGD0Rrk3q+zjXmhk/CvLBw=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner121-112.delta" sparkle:deltaFrom="112" length="411042" type="application/octet-stream" sparkle:edSignature="9bVLu+7FPHfgx/l9++V1VIvQQ+EMvS8c3OX/UFjwHW+iQLG3Wm2hNNYZM0EIyCJ6ior/BA1brEp1uy8BM3DXBA=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner121-111.delta" sparkle:deltaFrom="111" length="418262" type="application/octet-stream" sparkle:edSignature="HbPuTPnX/FX0myMEln7SkhGn+ugiL1WOQqgijU0TDtr2SO7At+jGcEWPghLoIQTUZEVU6qYcc7xnf+Nhxb0EAQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0</title>
+            <pubDate>Tue, 08 Dec 2026 14:39:09 -0500</pubDate>
+            <sparkle:version>119</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412-Liner-1.0-119.zip" length="9677164" type="application/octet-stream" sparkle:edSignature="GR4wt7lqS8r6O0WnXeJhWaUmaCVkd6JKWRWIn4FGsPAFKrb1PojtZW+r0t1Hw24pBsjaAW3sV4JEXS/3lQPmAg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner119-112.delta" sparkle:deltaFrom="112" length="407330" type="application/octet-stream" sparkle:edSignature="Xd1cwlmtAkK2f/qDAmSSG6DgwoyifAB1jno3BpURhW6lfBof1+nLOrBgvQt30j8EXeuwuQ5qpJo6tGZUIYrNDw=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner119-111.delta" sparkle:deltaFrom="111" length="416530" type="application/octet-stream" sparkle:edSignature="sKP+3cx+sg8BXlW6vZWwKvlwbKd93CDAREZPNCMN+af35fal1y1p3dHgvzo3eH2E2DuSyKb37Vk6JAIBWdAYBw=="/>
+                <enclosure url="https://gdsteelers.github.io/412-updates/412-liner/412%20Liner119-110.delta" sparkle:deltaFrom="110" length="418790" type="application/octet-stream" sparkle:edSignature="mI7FkCtu4dGN1kJdTLWuKBOsDwvPIBffB7FfFEwH4VoV8ha5LrfmzhIBmDobTrZNo0IcRTLezwBwk6YL5358Cg=="/>
+            </sparkle:deltas>
+        </item>
+    </channel>
+</rss>
+<!-- sparkle-signatures:
+edSignature: haHxxtdxyB2biHwSJibWTyl5UImJD+hFJiWnWuplTapbrs8JzmZDmqoZP0M9lgj14atyF1DQDpnVcveT1pvaBg==
+length: 4792
+-->
